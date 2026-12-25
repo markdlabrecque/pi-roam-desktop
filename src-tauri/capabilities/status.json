@@ -1,0 +1,7 @@
+{
+  "identifier": "status",
+  "description": "The app's own status screen. It names no remote URL, so Pi Roam's page can call nothing.",
+  "windows": ["main"],
+  "local": true,
+  "permissions": ["allow-status", "allow-retry", "allow-set-address", "allow-hold", "allow-back"]
+}
