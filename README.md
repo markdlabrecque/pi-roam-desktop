@@ -47,3 +47,7 @@ server), redrawn at full size in `app-icon.svg`. To regenerate the icons:
 ```sh
 cargo test --manifest-path src-tauri/Cargo.toml
 ```
+
+## License
+
+MIT. The fonts in `ui/fonts` (Fraunces, Instrument Sans) are under the SIL Open Font License.
