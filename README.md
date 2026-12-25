@@ -22,6 +22,18 @@ On macOS it builds one app for both Mac chips, signed ad hoc only, into
 `~/Applications/Pi Roam.app`. On Linux it installs
 `~/.local/bin/pi-roam-desktop` and a launcher entry.
 
+On NixOS, build it with Nix instead: `rustPlatform.buildRustPackage` with
+`cargo-tauri.hook`, `cargoRoot = "src-tauri"`, and `webkitgtk_4_1`,
+`glib-networking` and `aws-lc` as build inputs (nixpkgs builds `aws-lc-sys`
+against its own AWS-LC). Skip the test that resolves a name, since the build
+sandbox has no network: `--skip=check::tests::a_name_that_does_not_resolve_is_not_found`.
+
+## Releases
+
+A release is a version tag on main (`v0.2.0`). Set the same version in
+`src-tauri/Cargo.toml` and `src-tauri/tauri.conf.json` first. There's no CI:
+installs build from the tag on the machine.
+
 ## Use
 
 The app starts at `https://nix.tailc0e3c3.ts.net:8799`. To change it, choose
