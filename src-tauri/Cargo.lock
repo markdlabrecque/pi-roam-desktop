@@ -2149,8 +2149,9 @@ dependencies = [
 
 [[package]]
 name = "pi-roam-desktop"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
+ "gtk",
  "open",
  "serde",
  "serde_json",
@@ -2158,6 +2159,7 @@ dependencies = [
  "tauri-build",
  "tauri-plugin-window-state",
  "ureq",
+ "webkit2gtk",
 ]
 
 [[package]]
